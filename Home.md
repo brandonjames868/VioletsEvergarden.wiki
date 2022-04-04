@@ -10,6 +10,7 @@ Theme Link: [https://wordpress.org/themes/bosa/](https://wordpress.org/themes/bo
 ## - _Features_:
 * On the home page, there will be quick access links to easily navigate to the other pages on the site. 
 * There will be a search bar to search for keywords that may help a customer navigate 
+* The items for sale will be categorized so that they will be easy to find.
 
 ## - _Team Members_:
 * Adam Joseph (813003807)
