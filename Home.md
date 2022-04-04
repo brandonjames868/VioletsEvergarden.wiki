@@ -17,4 +17,7 @@ Theme Link: [https://wordpress.org/themes/bosa/](https://wordpress.org/themes/bo
 * Aleksi Olivier (816023287)
 
 ## - _Live Website_:
-Violets Evergarden: [https://brajam10.dreamhosters.com/](https://brajam10.dreamhosters.com/)
+[Violets Evergarden](https://brajam10.dreamhosters.com/)
+
+## - _Demo Video_:
+Demo Video
