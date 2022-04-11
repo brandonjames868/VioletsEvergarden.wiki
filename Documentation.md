@@ -105,7 +105,7 @@ Theme Link: [https://wordpress.org/themes/bosa/](https://wordpress.org/themes/bo
 
 We are using images that relate to everything of an agricultural and green nature. 
 
-* Colours - Green, white 
+* Colours - Deep Jungle Green(Hex: 004644) , White (#FFFFFF)
 * Typography Rules - 
 * Hover states - Text colour: Blue, no dropdowns 
 * Animations - N/A
