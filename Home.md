@@ -37,25 +37,26 @@ Some of the goals we hope to achieve with this site are:
 ### Site Map 
 The site is mapped as follows: 
 - Home 
+  - About us 
+     - History
+     - Team 
+  - Event 
+    - Event posts
   - Blog
     - Blog posts
     - Plants
       - Plant posts 
-    - Event 
-      - Event posts
     - Tips
       - Tip posts
     - Tools
       - Tool posts
+  - Contact us
   - Shop
   - My account
     - Wishlist
     - Cart
       - Checkout
-  - About us 
-     - History
-     - Team 
-  - Contact us
+
 
 [Site Map](https://www.gloomaps.com/Zlxgs7TcqE)
 
