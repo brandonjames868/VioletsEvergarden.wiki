@@ -39,15 +39,19 @@ The site is mapped as follows:
 - Home 
   - Blog
     - Blog posts
-  - Plants
-    - Plant posts 
-  - Event 
-    - Event posts
-  - Tips
-    - Tip posts
-  - Tools
-    - Tool posts
-  - Shopping cart
+    - Plants
+      - Plant posts 
+    - Event 
+      - Event posts
+    - Tips
+      - Tip posts
+    - Tools
+      - Tool posts
+  - Shop
+  - My account
+    - Wishlist
+    - Cart
+      - Checkout
   - About us 
      - History
      - Team 
@@ -78,16 +82,19 @@ The site is mapped as follows:
 
 ### Page Templates 
 * Home - Displays a few posts of different post types
-* Blog - Displays blog posts in reverse chronological order
-* Plants - lists all the plant posts in reverse chronological order
-* Event - lists all the event posts in reverse chronological order
-* Tips - lists all the tip posts in reverse chronological order
-* Tools - lists all the tool posts in reverse chronological order
-* shopping cart - Shows the items that the customer placed in their shopping cart
 * About us - Gives information about the business
      - History - A background on the business and our goals or mission
      - Team - A brief introduction to the key members behind the business.
-* Contact us - Our contact information (phone number, address, email address, social media handles) 
+* Blog - Displays blog posts in reverse chronological order
+  * Plants - lists all the plant posts in reverse chronological order
+  * Event - lists all the event posts in reverse chronological order
+  * Tips - lists all the tip posts in reverse chronological order
+  * Tools - lists all the tool posts in reverse chronological order
+* Contact us - Our contact information (phone number, address, email address, social media handles)
+* Shop - Lists all the products we have for sale.
+* My Account - shows your account dashboard
+  * Wishlist - shows all the items in the customer wishlist
+  * Cart - Shows the items that the customer placed in their shopping cart 
 
 ## Website Design 
 Some of the website's design was created before hand. We used a theme (Bosa), as the base for our design. 
